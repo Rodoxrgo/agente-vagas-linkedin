@@ -11,9 +11,9 @@ EMAIL_PASSWORD = "jircscolafwjjbaf"
 IMAP_SERVER = "imap.mail.yahoo.com"
 IMAP_PORT = 993
 
-# Configurações do Twilio
-TWILIO_ACCOUNT_SID = "PASTE_YOUR_SID_HERE"
-TWILIO_AUTH_TOKEN = "PASTE_YOUR_AUTH_TOKEN_HERE"
+# Configurações do Twilio (agora via variáveis de ambiente)
+TWILIO_ACCOUNT_SID = os.environ["TWILIO_ACCOUNT_SID"]
+TWILIO_AUTH_TOKEN = os.environ["TWILIO_AUTH_TOKEN"]
 TWILIO_WHATSAPP_NUMBER = "whatsapp:+14155238886"
 DESTINATION_NUMBER = "whatsapp:+558494418791"
 
